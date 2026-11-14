@@ -8,5 +8,6 @@ Options suggested after the article was published. Each one is built against the
 |---|---|---|---|---|
 | [MyGo, webview mode](Addendum-MyGo) | Wails | like Wails | no | desktop only |
 | [MyGo, native UI mode](Addendum-MyGo) | Fyne, Cogent | fastest measured, desktop and browser | no | both (WASM) |
+| [go-gui](Addendum-go-gui) | MyGo native UI, Fyne, Cogent | fast, but its grid pages and a polished table needs custom work | no (Linux, Windows); yes on macOS | both (WASM) |
 
 Suggestions are welcome as [issues](https://github.com/justinfx/go-gui-experiments/issues). The template each addendum follows is [`addenda/TEMPLATE.md`](https://github.com/justinfx/go-gui-experiments/blob/main/addenda/TEMPLATE.md).
