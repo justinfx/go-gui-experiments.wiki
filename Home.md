@@ -1,5 +1,10 @@
 Companion wiki for [One Go App, Served Five Ways](https://justinfx.com/2026/11/10/go-gui-five-ways/). The code, harness and raw results are in this repository; see the [README](https://github.com/justinfx/go-gui-experiments#readme).
 
+The follow-ups come in two kinds:
+
+- **Addenda** compare one new framework with the article's apps, using the same app and harness.
+- **Feature comparisons** test one demanding feature across several stacks and libraries.
+
 ## Addenda
 
 Options suggested after the article was published. Each one is built against the same spec and shared core, measured with the same harness on the same machine, and compared with the article's closest options.
@@ -13,4 +18,13 @@ Options suggested after the article was published. Each one is built against the
 | [IUP-Go](Addendum-IUP-Go) | MIQT, MyGo native UI, NSGo, Fyne | yes with its drawn grid (plain look); the native table stutters | yes by default; or a prebuilt C library | both, but the browser build needs Emscripten |
 | [Gophics](Addendum-Gophics) | MyGo native UI, NSGo, go-gui, Fyne | yes, desktop and browser, no loading rows | no, on any desktop | both, self-drawn everywhere; browser needs WebGPU |
 
+## Feature comparisons
+
+Each one adds a new shared core for the feature, gives every app the same experience requirements, and benchmarks them one at a time on the same machine.
+
+| Comparison | Stacks | Finding |
+|---|---|---|
+| [Node graph](Comparison-Node-Graph) | Wails + Svelte Flow, Wails + LiteGraph, GoTTH + LiteGraph, MyGo native UI, NSGo | The graph library decided scaling: canvas drawing stayed smooth with 5,000 nodes in view, Svelte Flow froze. With the same library, the framework barely mattered. |
+
 Suggestions are welcome as [issues](https://github.com/justinfx/go-gui-experiments/issues). The template each addendum follows is [`addenda/TEMPLATE.md`](https://github.com/justinfx/go-gui-experiments/blob/main/addenda/TEMPLATE.md).
+
