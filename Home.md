@@ -18,6 +18,7 @@ Options suggested after the article was published. Each one is built against the
 | [IUP-Go](Addendum-IUP-Go) | MIQT, MyGo native UI, NSGo, Fyne | yes with its drawn grid (plain look); the native table stutters | yes by default; or a prebuilt C library | both, but the browser build needs Emscripten |
 | [Gophics](Addendum-Gophics) | MyGo native UI, NSGo, go-gui, Fyne | yes, desktop and browser, no loading rows | no, on any desktop | both, self-drawn everywhere; browser needs WebGPU |
 | [Shirei](Addendum-Shirei) | MyGo native UI, NSGo, Gophics, go-gui | yes, desktop and browser, no loading rows | no, on any desktop | both, self-drawn everywhere, immediate mode; nothing native on the desktop |
+| [Wails FluidUI](Addendum-Wails-FluidUI) | Fyne, Cogent, Wails | yes, with loading rows on fast scrolls | no, with a build tag; the default macOS and Linux builds use it | desktop only, self-drawn with native menus and dialogs |
 
 ## Feature comparisons
 
